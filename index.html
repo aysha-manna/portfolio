@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f4f4;
+        color: #333;
+    }
+
+    header {
+        background: #0f0e0e;
+        color: white;
+        text-align: center;
+        padding: 0px 20px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    header p {
+        margin-top: 10px;
+    }
+
+    section {
+        max-width: 900px;
+        margin: 42px auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #080707;
+        color: white;
+        margin-top: 40px;
+    }
+
+    a {
+        color: #0077ff;
+        text-decoration: none;
+    }
+    img{
+        margin-top: 100px;
+        border-radius: 50%;
+        width: 150px;
+        height: 150px;
+        position: relative;
+        top: 5px;
+        left: 5px;
+       
+    }
+    .header h1{
+        margin-top: 10px;
+    }
+    
+</style>
+</head>
+<body>
+<header>
+    <img src="image/Aysha.jpeg" alt="manna">
+    <h1>Aysha Manna MK</h1>
+    <p>Web Developer | Designer | Student</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I'm a passionate web developer who enjoys building modern,
+            responsive websites and web applications.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Cache analysis</h3>
+                <p>Analyzed cache performance based on hit and miss rate using ripes simulator.</p>
+            </div>
+
+            <div class="card">
+                <h3>Prediction Application</h3>
+                <p>A Flight ticket price prediction machine learning model using random forest.</p>
+            </div>
+
+            <div class="card">
+                <h3>Movie Website</h3>
+                <p>Displays movie information.</p>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="card">
+                <h3>Python programming</h3>
+                <h3>C programming</h3>
+                <h3>HTML</h3>
+                <h3>CSS</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: ayshamannamk1023@gmail.com</p>
+        <p>Linkdin: <a href="https://www.linkedin.com/in/aysha-manna-mk-122733331">Aysha Linkdin</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>THANK YOU!</p>
+</footer>
+
+</body>
+</html>
